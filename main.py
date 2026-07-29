@@ -1,6 +1,6 @@
 import sys
 import pygame
-
+# --- IGNORE ---
 WINDOW_WIDTH = 920
 WINDOW_HEIGHT = 760
 FPS = 60
